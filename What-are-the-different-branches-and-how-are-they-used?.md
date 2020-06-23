@@ -2,4 +2,4 @@
 - **master**
 - **develop**
 - **feature**
-- **infrastructure**
+- **infra**
