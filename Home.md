@@ -1,5 +1,7 @@
 # Welcome
 ## Check in's
+## Task Workflow
+![](https://github.com/oci-labs/check-ins/blob/develop/task%20workflow.png?raw=true)
 
 ## REST Endpoints
 ### Sample
