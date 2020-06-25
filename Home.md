@@ -4,6 +4,18 @@
 ![](https://github.com/oci-labs/check-ins/blob/develop/task%20workflow.png?raw=true)
 ## Architecture
 ![](https://user-images.githubusercontent.com/119564/85430172-65973280-b545-11ea-82a2-a97d94497573.png)
+## Database Schema
+```
+CREATE TABLE checkins(
+   id varchar PRIMARY KEY,
+   teamMemberId varchar,
+   pdlId varchar,
+   checkInDate date,
+   targetQtr varchar,
+   targetYear varchar
+);
+```
+
 ## REST Endpoints
 ### Sample
 - **GET**       `/sample/:brand`             -- See all samples
