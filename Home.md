@@ -2,7 +2,8 @@
 ## Check in's
 ## Task Workflow
 ![](https://github.com/oci-labs/check-ins/blob/develop/task%20workflow.png?raw=true)
-
+## Architecture
+![](https://user-images.githubusercontent.com/119564/85430172-65973280-b545-11ea-82a2-a97d94497573.png)
 ## REST Endpoints
 ### Sample
 - **GET**       `/sample/:brand`             -- See all samples
