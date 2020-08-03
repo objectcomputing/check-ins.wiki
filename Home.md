@@ -16,6 +16,40 @@ CREATE TABLE checkins(
 );
 ```
 
+### Guilds
+```
+drop table if exists guilds;
+CREATE TABLE guilds(
+   guildid varchar PRIMARY KEY,
+   name varchar UNIQUE,
+   description varchar
+);
+```
+### Guild Members
+```
+drop table if exists guildMembers;
+CREATE TABLE guildMembers(
+   id varchar PRIMARY KEY,
+   guildid varchar REFERENCES guilds(guildid),
+   memberid varchar REFERENCES member_profile(uuid),
+   lead boolean default false,
+   UNIQUE(guildid, memberid)
+);
+```
+
+### Action Items
+```
+drop table if exists action_items;
+CREATE TABLE action_items(
+   id varchar PRIMARY KEY,
+   checkinId varchar REFERENCES checkins(id),
+   createdById varchar REFERENCES member_profile(uuid),
+   description varchar
+);
+```
+
+
+
 ## REST Endpoints
 ### Sample
 - **GET**       `/sample/:brand`             -- See all samples
