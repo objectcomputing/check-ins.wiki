@@ -25,6 +25,8 @@ CREATE TABLE guilds(
    description varchar
 );
 ```
+![](https://raw.githubusercontent.com/wiki/oci-labs/check-ins/images/guilds.png)
+
 ### Guild Members
 ```
 drop table if exists guildMembers;
@@ -36,6 +38,7 @@ CREATE TABLE guildMembers(
    UNIQUE(guildid, memberid)
 );
 ```
+![](https://raw.githubusercontent.com/wiki/oci-labs/check-ins/images/guild_members.png)
 
 ### Action Items
 ```
@@ -47,34 +50,7 @@ CREATE TABLE action_items(
    description varchar
 );
 ```
-### Agenta Items
-```
-drop table if exists action_items;
-CREATE TABLE agenda_items(
-   id varchar PRIMARY KEY,
-   checkinId varchar REFERENCES checkins(id),
-   createdById varchar REFERENCES member_profile(uuid),
-   description varchar
-);
-```
-
-### Team
-```
-DROP TABLE IF EXISTS team;
-CREATE TABLE team (
-  uuid varchar PRIMARY KEY,
-  name varchar,
-  description varchar
-);
-
-DROP TABLE IF EXISTS team_member;
-CREATE TABLE team_member (
-  uuid varchar PRIMARY KEY,
-  teamId varchar REFERENCES team(uuid),
-  memberId varchar REFERENCES member_profile(uuid),
-  isLead boolean default false
-);
-```
+![](https://raw.githubusercontent.com/wiki/oci-labs/check-ins/images/action_items.png)
 
 
 
