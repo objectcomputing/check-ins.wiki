@@ -69,7 +69,7 @@ Junit with Mockito (TBD)
 ### Service End to End
 For our end to end service tests we will be utilizing [Testcontainers](https://www.testcontainers.org/) with [JUnit 5](https://www.testcontainers.org/quickstart/junit_5_quickstart/).
 
-#### Getting Started
+#### Getting Started with Testcontainers
 To start writing new end to end service tests you will need to have your test class extend [TestContainersSuite](https://github.com/oci-labs/check-ins/blob/develop/server/src/test/java/com/objectcomputing/checkins/services/TestContainersSuite.java).
 
 This abstract class will handle setting up the postgreSQL container which your tests will be using for checkinsdb. This class will zero out the database before each test case, ensuring that your tests will be deterministic and won't affect each other. Lastly it implements the [RepositoryFixture](https://github.com/oci-labs/check-ins/blob/develop/server/src/test/java/com/objectcomputing/checkins/services/fixture/RepositoryFixture.java), an interface that will contain a way for each of your tests to easily access the database crud repositories without needing to inject them in to your test cases. 
