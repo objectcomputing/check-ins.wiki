@@ -18,6 +18,6 @@ When you fill in the role override, the mapper will do a lookup similar to the t
 Once hitting submit the above database logic and magic is carried out, your request will go through a fake OAuthController that will mimic an OAuth issuer, and return back a JWT to the client which they can use for 1 hour before being forced to log in again for a new token.
 
 ### Swagger
-You will notice there is no authentication spot on the swagger_ui page, this is due to issues with not being able to control the state that is sent in through swagger. You still can use the swagger_ui locally, but your first step will be to do what we did above, and get logged in to receive a JWT. Once you are logged in and redirected to the home page, go to the [swagger endpoint](http://localhost:8080/swagger_ui). You should be able to execute all the endpoints the role you chose to login with would provide you.
+You will notice there is no authentication spot on the swagger_ui page, this is due to issues with not being able to control the state that is sent in through swagger. You still can use the swagger-ui locally, but your first step will be to do what we did above, and get logged in to receive a JWT. Once you are logged in and redirected to the home page, go to the [swagger endpoint](http://localhost:8080/swagger_ui). You should be able to execute all the endpoints the role you chose to login with would provide you.
 
 
