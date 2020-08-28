@@ -15,10 +15,10 @@ For Role Override you have 5 options
 
 When you fill in the role override, the mapper will do a lookup similar to the table above and grant you each role that matches your entry. For example if you had written SUPER in the role override textbox, the user tied to the email you put in above would be granted all three roles. These roles will be persisted in the database. The reverse is also true, if you pick a different role, roles you already had on that user may be taken away. For example if you decide to login in with the same user above, but put in a role override of PDL instead of the SUPER we did last time, the user will lose the roles of ADMIN and MEMBER, but keep the PDL role. 
 
-Once hitting submit the above database logic and magic is carried out, your request will go through a fake OAuthController that will mimic an OAuth issuer, and return back a JWT to the client which they can use for 1 hour before being forced to log in again for a new token.
+Once hitting submit the above database logic and magic is carried out, your request will go through a local only controller and Auth provider. You will get a Jwt added to your cookies after submitting. This cookie will grant you access for 1 hour or until logging out as that user. 
 
 ### Swagger
-Go to the [swagger endpoint](http://localhost:8080/swagger_ui). Click on the top level authorize button. For username type the the designated email of the user you want to impersonate or create. The password should be one of the role overrides listed above. You should be able to execute all the endpoints the role you chose to login with would provide you.
+Go to the [swagger endpoint](http://localhost:8080/swagger_ui). Then click the top level authorize button. For username type the the designated email of the user you want to impersonate or create. The password should be one of the role overrides listed above. You should be able to execute all the endpoints the role you chose to login with would provide you.
 
 ### Frontend Development Testing
 1. Run the backend with `MICRONAUT_ENVIRONMENTS=local`
