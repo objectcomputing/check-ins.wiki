@@ -14,4 +14,6 @@ As we are using a real database stood up for these tests, we will not be utilizi
 # Front End Testing:
 (TBD)
 # Automated End to End Testing
-Cyrpress (TBD)
+## Cypress
+
+[Cypress framework](https://www.cypress.io/) is a JavaScript-based end-to-end testing framework built on top of Mocha. The core benefits of Cypress include taking snapshots as the tests run and automatically reloading them whenever changes are made to the tests. The Cypress testing container is located in the Web-ui folder of the Check-ins application. To write your Cypress test, you should start by creating a `[Insert name].spec.js` file.
